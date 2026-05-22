@@ -1,0 +1,13 @@
+{
+  "claude_data_dir": "C:\\Users\\YOUR_USERNAME\\.claude\\projects",
+  "vault_root": "C:\\path\\to\\your\\obsidian\\vault",
+  "project_map": {
+    "C--Users-YOUR_USERNAME-Desktop-YourProject": "wiki/conversations",
+    "C--Users-YOUR_USERNAME-Desktop-YourOtherProject": "wiki/other-project/sessions"
+  },
+  "claude_process_names": ["claude.exe", "claude desktop.exe"],
+  "schedule_days": 3,
+  "schedule_time": "02:00",
+  "manifest_path": "tools/session_archive_manifest.json",
+  "closed_after_hours": 2
+}
